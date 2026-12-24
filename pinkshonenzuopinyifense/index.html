@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pinkshonen作品_粉色少年原画集_视觉创作与系列插画</title>
+<meta name="description" content="pinkshonen作品专题：收录粉色少年系列插画、角色设定与视觉创作解析，展示彩稿、线稿、场景及衍生周边，呈现简约柔和的二次元美学。">
+<link rel="canonical" href="https://www.pinkshonen.example/">
+<meta name="theme-color" content="#e8567a">
+<meta property="og:title" content="pinkshonen作品_粉色少年原画集_视觉创作与系列插画">
+<meta property="og:description" content="pinkshonen作品专题，收录系列插画、角色设定与视觉创作解析，展示彩稿、线稿、场景及衍生周边。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.pinkshonen.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "pinkshonen作品",
+  "url": "https://www.pinkshonen.example/",
+  "description": "pinkshonen作品专题，收录粉色少年系列插画、角色设定与视觉创作解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "pinkshonen"
+  }
+}
+</script>
+<style>
+:root{
+  --pink:#e8567a;
+  --pink-deep:#c23a5c;
+  --pink-soft:#fdeef2;
+  --ink:#1b2430;
+  --ink-soft:#3c4a5c;
+  --muted:#6d7b8d;
+  --line:#e3e8f0;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --mint:#2fb3a0;
+  --shadow:0 10px 30px rgba(27,36,48,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--pink-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:clamp(1.5rem,3.2vw,2.1rem);}
+h3{font-size:clamp(1.1rem,2.2vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--pink);color:#fff;padding:.6em 1em;border-radius:0 0 8px 0;z-index:99;}
+.skip:focus{left:0;}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px;border-radius:4px;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--ink);}
+.logo:hover{text-decoration:none;}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--pink),#ff9bb3);display:grid;place-items:center;color:#fff;font-weight:900;font-size:.95rem;}
+.logo span.accent{color:var(--pink-deep);}
+.nav-toggle{
+  display:none;background:var(--pink-soft);border:1px solid #f6cfda;color:var(--pink-deep);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;font-weight:600;
+}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;}
+.nav a{padding:.5rem .8rem;border-radius:8px;color:var(--ink-soft);font-weight:600;font-size:.95rem;}
+.nav a:hover,.nav a:focus-visible{background:var(--pink-soft);color:var(--pink-deep);text-decoration:none;}
+.nav a.active{background:var(--pink);color:#fff;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#fff5f8 0%,#fdf2f6 45%,#eef6f7 100%);
+  padding:clamp(2.5rem,7vw,5rem) 0 clamp(2rem,5vw,3.5rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(232,86,122,.20),transparent 70%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-block;background:#fff;border:1px solid #f6cfda;color:var(--pink-deep);
+  padding:.28rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.6px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:var(--pink-deep);}
+.hero-lead{color:var(--ink-soft);font-size:clamp(1rem,1.9vw,1.1rem);max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:10px;padding:.72rem 1.25rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--pink);color:#fff;box-shadow:0 8px 20px rgba(232,86,122,.28);}
+.btn-primary:hover{background:var(--pink-deep);text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--pink-deep);border-color:#f0c3d1;}
+.btn-ghost:hover{background:var(--pink-soft);text-decoration:none;transform:translateY(-2px);}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;background:#fff;}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1.6rem;}
+.hero-stats div{min-width:96px;}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--pink-deep);}
+.hero-stats span{font-size:.85rem;color:var(--muted);}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.2rem,5.5vw,4rem) 0;}
+.section-head{max-width:46em;margin-bottom:1.6rem;}
+.section-head .kicker{color:var(--mint);font-weight:800;font-size:.82rem;letter-spacing:1.2px;text-transform:uppercase;}
+.section-head p{color:var(--ink-soft);margin:0;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem;}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s ease;
+}
+.filter-btn:hover{border-color:var(--pink);color:var(--pink-deep);}
+.filter-btn.active{background:var(--pink);border-color:var(--pink);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem .95rem;
+}
+.search-box input{border:0;outline:0;font-size:.9rem;padding:.3rem 0;width:150px;background:transparent;color:var(--ink);}
+.search-box input::placeholder{color:#9aa7b6;}
+.search-box button{border:0;background:var(--pink-soft);color:var(--pink-deep);border-radius:999px;padding:.35rem .85rem;font-weight:700;cursor:pointer;font-size:.85rem;}
+.search-box button:hover{background:#f9d9e3;}
+.search-hint{font-size:.85rem;color:var(--muted);margin:.2rem 0 1.2rem;min-height:1.4em;}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f2c8d5;}
+.card-media{position:relative;overflow:hidden;background:#f2f5f9;}
+.card-media img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .35s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);color:var(--pink-deep);
+  font-size:.75rem;font-weight:800;padding:.2rem .6rem;border-radius:999px;border:1px solid #f6d3de;
+}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.card-meta{font-size:.8rem;color:var(--muted);}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .7rem;font-size:.82rem;font-weight:600;cursor:pointer;transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--pink);color:var(--pink-deep);background:var(--pink-soft);}
+.icon-btn.liked{background:var(--pink);border-color:var(--pink);color:#fff;}
+.icon-btn.faved{background:var(--mint);border-color:var(--mint);color:#fff;}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+.empty[hidden]{display:none;}
+
+/* narrative */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,2.5rem);align-items:start;}
+.note-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem;}
+.note-list li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--pink);border-radius:12px;padding:.85rem 1rem;font-size:.95rem;color:var(--ink-soft);}
+.note-list li b{color:var(--ink);}
+.figure-frame{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;}
+.figure-frame img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+.caption{font-size:.82rem;color:var(--muted);margin-top:.6rem;}
+
+/* timeline */
+.timeline{display:grid;gap:1rem;position:relative;margin-top:1rem;}
+.timeline-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+}
+.step{
+  width:44px;height:44px;border-radius:12px;background:var(--pink-soft);color:var(--pink-deep);
+  display:grid;place-items:center;font-weight:900;font-size:1rem;
+}
+.timeline-item h3{margin:0 0 .25rem;font-size:1.05rem;}
+.timeline-item p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:52em;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--pink-soft);}
+.faq-q .chev{transition:transform .2s ease;color:var(--pink-deep);font-weight:900;}
+.faq-item.open .chev{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* newsletter / cta */
+.cta-band{
+  background:linear-gradient(135deg,#1b2430 0%,#2b3a4d 100%);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem;}
+.cta-band p{color:#c6d2e0;margin:0;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 180px;border:1px solid #3f5167;background:#22303f;color:#fff;border-radius:10px;padding:.72rem .9rem;font-size:.9rem;
+}
+.cta-form input::placeholder{color:#8fa1b5;}
+.cta-form button{border:0;background:var(--pink);color:#fff;border-radius:10px;padding:.72rem 1.1rem;font-weight:800;cursor:pointer;}
+.cta-form button:hover{background:#ff7c9c;}
+.form-msg{font-size:.85rem;color:#9fe3d6;margin-top:.6rem;min-height:1.3em;}
+
+/* footer */
+.site-footer{background:#141c26;color:#c2cfdd;padding:clamp(2rem,4vw,2.8rem) 0 1.2rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#c2cfdd;}
+.site-footer a:hover{color:#ff9bb3;}
+.footer-list{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem;}
+.footer-bottom{border-top:1px solid #26313f;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8a9bb0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+.copy-btn{background:#22303f;border:1px solid #36475a;color:#c2cfdd;border-radius:8px;padding:.3rem .7rem;font-size:.8rem;cursor:pointer;}
+.copy-btn:hover{border-color:#ff9bb3;color:#ff9bb3;}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1b2430;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--pink);color:#fff;border:0;cursor:pointer;font-size:1.1rem;font-weight:900;
+  box-shadow:0 8px 20px rgba(232,86,122,.35);opacity:0;pointer-events:none;transition:all .25s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--pink-deep);}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;padding:.5rem;}
+  .nav a{display:block;padding:.7rem .9rem;}
+  .two-col{grid-template-columns:1fr;}
+  .gallery{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .header-inner{position:relative;}
+  .footer-grid{grid-template-columns:1fr;}
+  .timeline-item{grid-template-columns:1fr;gap:.6rem;}
+}
+@media (max-width:480px){
+  .hero-stats{gap:1rem;}
+  .btn{width:100%;justify-content:center;}
+  .gallery{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="pinkshonen作品 首页">
+      <span class="logo-mark" aria-hidden="true">P</span>
+      <span>pinkshonen<span class="accent">作品</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="站点导航">
+      <ul>
+        <li><a class="active" href="#works">作品集</a></li>
+        <li><a href="#story">创作解析</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">订阅与联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">PINKSHONEN · 系列原画与角色企划</span>
+        <h1>pinkshonen作品：<em>以粉色为语言</em>的少年群像创作档案</h1>
+        <p class="hero-lead">pinkshonen作品围绕“粉色少年”这一视觉母题展开，从彩稿、线稿到场景与周边设计，记录色彩、情绪与人物之间的关系。这里收录了小澄、里加、橘野、真白等角色的完整设定与创作手记，也记录每一次从草图到成稿的推敲过程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品集</a>
+          <a class="btn btn-ghost" href="#story">阅读创作解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>126</b><span>系列插画</span></div>
+          <div><b>18</b><span>角色设定</span></div>
+          <div><b>9</b><span>合作企划</span></div>
+          <div><b>2021</b><span>持续创作至今</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1200&q=80" width="1200" height="900" alt="pinkshonen作品中的粉色少年彩稿，画面以粉与青色调表现人物侧脸与光影" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Works / 作品集</span>
+        <h2>pinkshonen作品选集</h2>
+        <p>按创作类型筛选，快速定位感兴趣的系列。每件作品都标注了媒介、完成时间与创作背景，点击喜欢或收藏可以记录你的偏好。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品类型筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="彩稿">彩稿</button>
+        <button class="filter-btn" data-filter="线稿">线稿</button>
+        <button class="filter-btn" data-filter="场景">场景</button>
+        <button class="filter-btn" data-filter="设定">角色设定</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px;">搜索作品</label>
+          <input id="searchInput" type="search" placeholder="搜索作品名称或角色" aria-describedby="searchHint">
+          <button id="searchBtn" type="button">筛选</button>
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+
+      <div class="gallery" id="gallery">
+        <article class="card" data-type="彩稿" data-keywords="小澄 晴日 粉色少年 彩稿">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=800&q=80" width="800" height="600" alt="pinkshonen作品《小澄·晴日》彩稿，少年手持透明伞站在粉色云层下" loading="lazy">
+            <span class="card-tag">彩稿</span>
+          </div>
+          <div class="card-body">
+            <h3>小澄·晴日</h3>
+            <p>以透明伞与粉色云层为道具，用高明度底色托出人物的安静气质。</p>
+            <span class="card-meta">数字绘画 · 2025.11</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">86</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="线稿" data-keywords="里加 素描 线稿 少年">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" width="800" height="600" alt="pinkshonen作品《里加·素描笔记》线稿，少年低头整理围巾的轮廓练习" loading="lazy">
+            <span class="card-tag">线稿</span>
+          </div>
+          <div class="card-body">
+            <h3>里加·素描笔记</h3>
+            <p>围巾与肩线的结构练习，强调转折处的呼吸感与留白节奏。</p>
+            <span class="card-meta">铅笔线稿 · 2025.09</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">54</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="场景" data-keywords="橘野 天台 黄昏 场景">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=80" width="800" height="600" alt="pinkshonen作品《橘野·天台黄昏》场景插画，屋顶栏杆与橘粉色晚霞" loading="lazy">
+            <span class="card-tag">场景</span>
+          </div>
+          <div class="card-body">
+            <h3>橘野·天台黄昏</h3>
+            <p>把少年放在屋顶边缘，用晚霞的橘粉过渡表现城市里的独处时刻。</p>
+            <span class="card-meta">场景插画 · 2025.07</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">132</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="设定" data-keywords="真白 角色设定 服装">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=800&q=80" width="800" height="600" alt="pinkshonen作品《真白·角色设定》三视图与服装配色草案" loading="lazy">
+            <span class="card-tag">角色设定</span>
+          </div>
+          <div class="card-body">
+            <h3>真白·角色设定</h3>
+            <p>真白的正面、侧面与背面设定，附服装色卡与发型变化说明。</p>
+            <span class="card-meta">设定稿 · 2025.05</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">97</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="彩稿" data-keywords="雨夜 便利店 粉光 彩稿">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=800&q=80" width="800" height="600" alt="pinkshonen作品《雨夜便利店》彩稿，少年站在便利店粉色灯箱前" loading="lazy">
+            <span class="card-tag">彩稿</span>
+          </div>
+          <div class="card-body">
+            <h3>雨夜便利店</h3>
+            <p>用灯箱的粉色反光做唯一光源，营造湿润、安静的城市夜景。</p>
+            <span class="card-meta">数字绘画 · 2025.03</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">205</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="线稿" data-keywords="晨跑 动态 线稿 少年">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80" width="800" height="600" alt="pinkshonen作品《晨跑》动态线稿，少年跑步时衣角扬起的瞬间" loading="lazy">
+            <span class="card-tag">线稿</span>
+          </div>
+          <div class="card-body">
+            <h3>晨跑</h3>
+            <p>一组连续动态草图，用于校准跑步动作的重心与衣料飘动方向。</p>
+            <span class="card-meta">动态草图 · 2024.12</span>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">41</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyHint" hidden>没有找到匹配的 pinkshonen作品，试试其他关键词或切换筛选类型。</div>
+    </div>
+  </section>
+
+  <section id="story" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Story / 创作解析</span>
+        <h2>为什么是粉色少年：pinkshonen作品的视觉母题</h2>
+        <p>粉色并不只属于温柔。在这套作品里，它被用来处理明亮、脆弱与勇气之间的拉扯，让少年群像拥有更细密的情绪层次。</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3>色彩：把粉色当作结构色</h3>
+          <p>pinkshonen作品中最常见的做法，是把粉色当成结构色而非装饰色。肤色阴影、天空过渡、服装边缘都使用同一色相的明度梯度，再以少量青绿作补色，让画面在保持柔和的同时不显甜腻。彩稿《雨夜便利店》就只保留了灯箱的粉色与雨滴的青色，人物轮廓靠冷暖交界线完成。</p>
+          <h3>人物：让少年保留一点犹豫</h3>
+          <p>系列里的少年从不摆出过度自信的姿态。小澄会下意识地扶伞，里加习惯把目光压在围巾上，橘野总是站在画面边缘。这些细小动作来自长期观察，也让每张插画有可读的叙事空间。角色设定稿中，我为每个人保留了两套发型与三种表情，方便在后续场景里保持统一。</p>
+          <ul class="note-list">
+            <li><b>母题一</b>：透明介质——伞、玻璃、水汽，用来承载粉色光线的折射。</li>
+            <li><b>母题二</b>：边缘站位——人物常处在画面三分之一处，留出情绪的空地。</li>
+            <li><b>母题三</b>：日常道具——便利店、天台、单车、耳机，让幻想落在生活里。</li>
+          </ul>
+        </div>
+        <div>
+          <figure class="figure-frame">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=80" width="1000" height="688" alt="pinkshonen作品色彩参考板，粉色与青绿色的明度过渡示例" loading="lazy">
+          </figure>
+          <p class="caption">粉色系明度参考板：从浅樱到玫红共十二级，配合青绿补色使用。</p>
+          <h3>叙事：围绕一次相遇展开</h3>
+          <p>整个系列可以看作同一座小城里不同少年的一天。清晨的晨跑、午后的天台、深夜的便利店，时间线彼此交错，却没有明确的因果顺序。这种松弛的叙事让观者自行拼接，也让后续的衍生企划更容易延展。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Process / 制作流程</span>
+        <h2>一件 pinkshonen作品如何完成</h2>
+        <p>从捕捉情绪到输出成稿，每件作品通常要经历四个阶段。流程公开，也方便合作方了解排期。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="step" aria-hidden="true">01</div>
+          <div>
+            <h3>情绪采集与速写</h3>
+            <p>先记录场景里的光与声音，再快速画出三到五张构图速写。此阶段只关心气氛是否成立，不纠结细节，通常会保留一张最打动人的方向继续推进。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="step" aria-hidden="true">02</div>
+          <div>
+            <h3>结构校对与线稿</h3>
+            <p>用低对比度线稿解决人体比例与透视问题，再转入干净线稿。线稿阶段会控制线条粗细变化，确保缩小观看时仍有清晰的层次。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="step" aria-hidden="true">03</div>
+          <div>
+            <h3>色彩铺陈与光设计</h3>
+            <p>先铺大面积底色确认粉色饱和度，再叠加光源与阴影。避免全画面同一种粉，通常会在暗部引入少量紫灰，让色调更耐看。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="step" aria-hidden="true">04</div>
+          <div>
+            <h3>细节收束与输出</h3>
+            <p>补充发丝、织物纹理与空气颗粒，统一锐度后输出高清版本，并同步生成用于社交平台的竖版裁切与用于印刷的 CMYK 版本。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ / 常见问答</span>
+        <h2>关于 pinkshonen作品 的常见问题</h2>
+        <p>整理了来自观者与需求方的高频问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">pinkshonen作品的风格关键词是什么？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>核心是高明度、低对抗的粉色系配色，搭配少量青绿补色；人物以少年为主，姿态克制，场景贴近城市日常。整体偏向简约柔和的二次元视觉，同时保留手绘肌理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">这些作品可以用于商用吗？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>个人浏览与分享无需授权。商业用途请通过页面下方联系方式沟通，我们会按用途、尺寸与投放渠道给出具体方案，授权范围与费用都会在合作前以书面形式确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">系列新作通常多久更新一次？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>稳定的彩稿大约每月一至两张，角色设定与场景稿按企划节点发布。大型合作项目会单独发布进度记录，订阅更新通知可以第一时间看到新作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与衍生周边或联合企划？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>欢迎品牌方、出版社与工作室联系。我们更看重内容气质是否一致，通常会先做一次小规模联名测试，再决定是否推进完整系列，这样可以控制双方的成本与风险。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅 pinkshonen作品 更新</h2>
+          <p>留下邮箱，第一时间收到新作发布、设定集预售与线下活动通知。我们只发送与创作相关的内容。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="email" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input id="email" type="email" placeholder="请输入邮箱地址" required>
+          <button type="submit">订阅</button>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>pinkshonen作品</h3>
+        <p style="font-size:.9rem;color:#a9b8c9;">以粉色为母题的少年群像插画与角色企划，持续记录从草图到成稿的每一步。所有内容均为独立创作，欢迎交流与授权合作。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-list">
+          <li><a href="#works">pinkshonen作品选集</a></li>
+          <li><a href="#story">创作解析</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul class="footer-list">
+          <li>邮箱：hello@pinkshonen.example</li>
+          <li>微博 / 小红书：@pinkshonen</li>
+          <li>工作时段：周一至周五 10:00–18:00</li>
+          <li><button class="copy-btn" id="copyLink" type="button">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 pinkshonen作品. 保留所有权利。</span>
+      <span>pinkshonen作品 · 粉色少年原画集</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  // ---------- 移动端导航折叠 ----------
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  // ---------- Toast ----------
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // ---------- 筛选 + 搜索 ----------
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#gallery .card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('searchHint');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type') || '';
+      var text = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var okType = (currentFilter === 'all') || (type === currentFilter);
+      var okQuery = q === '' || text.indexOf(q) !== -1;
+      var show = okType && okQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.hidden = visible !== 0;
+    if(q !== ''){
+      hint.textContent = '“' + q + '” 共匹配 ' + visible + ' 件 pinkshonen作品' + (currentFilter !== 'all' ? '（类型：' + currentFilter + '）' : '') + '。';
+    } else if(currentFilter !== 'all'){
+      hint.textContent = '当前筛选类型：' + currentFilter + '，共 ' + visible + ' 件作品。';
+    } else {
+      hint.textContent = '';
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var debounceTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(applyFilter, 180);
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  // ---------- 点赞与收藏 ----------
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var countEl = btn.querySelector('.count');
+    var base = parseInt(countEl.textContent, 10);
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? base + 1 : base;
+      toast(liked ? '已为这件 pinkshonen作品点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      toast(faved ? '已加入收藏夹' : '已从收藏夹移除');
+    });
+  });
+
+  // ---------- FAQ 展开折叠 ----------
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // ---------- 订阅表单 ----------
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      subMsg.style.color = '#ff9bb3';
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    subMsg.style.color = '#9fe3d6';
+    subMsg.textContent = '订阅成功，后续 pinkshonen作品 更新会发送到 ' + email;
+    subForm.reset();
+  });
+
+  // ---------- 复制链接 ----------
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('本页链接已复制'); }, function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); toast('本页链接已复制'); }
+    catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  // ---------- 回到顶部 ----------
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // ---------- 导航高亮 ----------
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>

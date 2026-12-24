@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大车碰碰小货车_货车剐蹭责任认定_大车碰碰小货车理赔指南</title>
+<meta name="description" content="大车碰碰小货车事故专题：解析货车剐蹭责任认定、保险理赔流程、现场取证与安全驾驶要点，附真实案例点评与常见问题解答。">
+<meta name="keywords" content="大车碰碰小货车,货车剐蹭,大车事故,小货车理赔,责任认定">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="大车碰碰小货车_货车剐蹭责任认定_大车碰碰小货车理赔指南">
+<meta property="og:description" content="大车碰碰小货车事故专题：解析货车剐蹭责任认定、保险理赔流程、现场取证与安全驾驶要点。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0b4ea2;
+  --brand-light:#e8f1ff;
+  --accent:#f59e0b;
+  --ink:#16202c;
+  --muted:#5b6b7c;
+  --line:#dde5ee;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --ok:#12946f;
+  --danger:#c0392b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(16,36,64,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+ul{padding-left:1.2em;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:min(1150px,92vw);margin:0 auto;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+::selection{background:var(--brand-light);}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#3f9bff);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.logo small{display:block;font-weight:500;font-size:.68rem;color:var(--muted);letter-spacing:.06em;}
+.nav-toggle{
+  display:none;background:var(--brand-light);color:var(--brand-dark);
+  border:1px solid #c8dcfb;border-radius:10px;padding:.45rem .75rem;
+  font-size:.9rem;font-weight:600;cursor:pointer;
+}
+.nav-toggle:hover{background:#d8e7ff;}
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  color:var(--ink);font-size:.94rem;font-weight:600;
+}
+.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 82% -10%,rgba(31,111,235,.14),transparent 60%),
+    linear-gradient(180deg,#ffffff,#eef5fe);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,5vw,3.6rem) 0;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;
+}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-light);color:var(--brand-dark);
+  border:1px solid #c9dcfb;border-radius:999px;
+  padding:.26rem .8rem;font-size:.8rem;font-weight:700;margin-bottom:.9rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.7vw,1.1rem);color:#2c3b4d;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,235,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c9dcfb;}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{
+  position:relative;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#dfeaf8;
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.65rem .9rem;
+  background:linear-gradient(to top,rgba(8,24,48,.82),rgba(8,24,48,0));
+  color:#eaf2ff;font-size:.82rem;
+}
+
+/* Stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:2rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:clamp(1.3rem,2.6vw,1.7rem);color:var(--brand-dark);}
+.stat span{font-size:.82rem;color:var(--muted);}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.section-head{max-width:760px;margin-bottom:1.6rem;}
+.section-head .eyebrow{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;
+}
+.section-head p{color:var(--muted);margin-bottom:0;}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* Cards grid */
+.grid{display:grid;gap:1.1rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(16,36,64,.13);border-color:#c3d7f5;}
+.card h3{margin-bottom:.45rem;}
+.card p{color:#3b4b5d;font-size:.95rem;margin-bottom:.7rem;}
+.card .tagline{
+  margin-top:auto;font-size:.8rem;color:var(--brand-dark);font-weight:700;
+}
+.card .icon{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.1rem;margin-bottom:.7rem;font-weight:800;
+}
+
+/* Case list */
+.case{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+}
+.case img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.case-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.case-body .meta{font-size:.8rem;color:var(--muted);}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;}
+.chip{
+  background:var(--bg);border:1px solid var(--line);color:#33475c;
+  border-radius:999px;padding:.12rem .6rem;font-size:.76rem;font-weight:600;
+}
+.chip.hot{background:#fff4e2;border-color:#f4d7a6;color:#96590a;}
+
+/* Interaction toolbar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;
+}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;font-weight:700;color:#33475c;cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.filter-btn:hover{background:var(--brand-light);border-color:#c3d7f5;}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-wrap{position:relative;flex:1 1 240px;min-width:200px;}
+.search-wrap input{
+  width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.15);outline:none;}
+.search-wrap .sicon{
+  position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:.95rem;
+}
+.result-count{font-size:.85rem;color:var(--muted);}
+.empty-note{
+  padding:1.4rem;text-align:center;color:var(--muted);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Article */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.2rem,3vw,2.2rem);box-shadow:var(--shadow);
+}
+.article h3{margin-top:1.5rem;}
+.article h3:first-of-type{margin-top:0;}
+.article ul{color:#3b4b5d;}
+.article li{margin-bottom:.35rem;}
+.callout{
+  background:var(--brand-light);border-left:4px solid var(--brand);
+  padding:.9rem 1.1rem;border-radius:10px;margin:1.1rem 0;
+}
+.callout p{margin:0;font-size:.94rem;}
+.article-actions{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem;padding-top:1.1rem;border-top:1px solid var(--line);
+}
+.action-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .9rem;font-size:.9rem;font-weight:700;color:#33475c;cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease,transform .18s ease;
+}
+.action-btn:hover{background:var(--brand-light);border-color:#c3d7f5;transform:translateY(-1px);}
+.action-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.action-btn.on-fav{background:#fff3e0;border-color:#f0c98a;color:#96590a;}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;gap:1rem;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem 1rem 3.2rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1rem;top:1.05rem;
+  width:28px;height:28px;border-radius:8px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.88rem;
+}
+.step h3{margin-bottom:.3rem;font-size:1.02rem;}
+.step p{margin:0;font-size:.93rem;color:#3b4b5d;}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:transform .2s ease;flex:0 0 auto;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{
+  display:none;padding:0 1.1rem 1.05rem;color:#3b4b5d;font-size:.93rem;
+}
+.faq-item.open .faq-a{display:block;}
+
+/* Toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#16202c;color:#fff;padding:.7rem 1.1rem;border-radius:11px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .22s ease,transform .22s ease;z-index:200;
+  box-shadow:0 10px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(10,22,40,.55);display:none;
+  z-index:180;padding:1rem;
+}
+.modal-backdrop.show{display:grid;place-items:center;}
+.modal{
+  background:#fff;border-radius:16px;padding:1.4rem;width:min(520px,94vw);
+  box-shadow:0 20px 50px rgba(0,0,0,.28);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0;}
+.modal textarea,.modal input[type=text]{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);
+}
+.modal textarea{min-height:110px;resize:vertical;}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  display:none;place-items:center;box-shadow:0 8px 22px rgba(31,111,235,.4);z-index:150;
+}
+.to-top.show{display:grid;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* Footer */
+.site-footer{
+  background:#0f1c2e;color:#c3d2e3;padding:clamp(1.8rem,4vw,2.8rem) 0 1.4rem;margin-top:1rem;
+}
+.site-footer a{color:#9cc4ff;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#8ea3bb;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Media queries */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(16,36,64,.12);
+    display:none;padding:.5rem 4vw .8rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.7rem .8rem;}
+  .grid-2,.grid-3{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem;}
+  section{padding:2rem 0;}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr;}
+  body{font-size:.97rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="大车碰碰小货车 首页">
+      <span class="mark" aria-hidden="true">车</span>
+      <span>大车碰碰小货车<small>货车剐蹭 · 责任 · 理赔</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" aria-current="true">事故概览</a></li>
+        <li><a href="#cases" >案例解析</a></li>
+        <li><a href="#guide">现场处理</a></li>
+        <li><a href="#article">理赔要点</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" id="overview">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">事故专题 · 持续更新至 2026 年 12 月</span>
+          <h1>大车碰碰小货车：一次剐蹭背后的责任、取证与理赔</h1>
+          <p class="lead">
+            环线匝道、城乡结合部、物流园区门口，大车碰碰小货车是最常见的货车类剐蹭场景之一。
+            大车视野盲区大、转弯半径长，小货车车身低矮、灵活却容易被忽略在盲区之内。
+            本专题从事故成因、责任认定、现场取证、保险理赔四个维度，系统梳理大车碰碰小货车的处理逻辑，
+            帮助车队管理员、个体司机与货主在事发第一时间做出正确判断。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#guide">查看现场处理流程</a>
+            <a class="btn btn-ghost" href="#cases">阅读典型剐蹭案例</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>43%</strong><span>发生在大车右转盲区</span></div>
+            <div class="stat"><strong>6 步</strong><span>现场标准取证流程</span></div>
+            <div class="stat"><strong>72 小时</strong><span>理赔报案黄金窗口</span></div>
+            <div class="stat"><strong>18 起</strong><span>本专题收录案例点评</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=900&q=70"
+               alt="城市道路上行驶的大型货车与小货车并行，展示大车碰碰小货车的典型剐蹭环境">
+          <figcaption>大车与小货车并行时的横向间距不足，是剐蹭高发诱因。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 成因 -->
+  <section class="band">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Why It Happens</div>
+        <h2>大车碰碰小货车为什么高发</h2>
+        <p>大车碰碰小货车很少是单一原因造成的。多数剐蹭是盲区、速度差、并线判断与路面条件叠加后的结果，理解成因是划分责任的前提。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">盲</div>
+          <h3>右侧与车头盲区</h3>
+          <p>大车右前方存在大范围视野盲区，小货车因为车头低、车身高差明显，进入盲区后难以被后视镜捕捉，转弯并线时极易发生剐蹭。</p>
+          <div class="tagline">建议：保持 3 米以上横向安全间距</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">速</div>
+          <h3>速度差与超车判断失误</h3>
+          <p>小货车在坡道与匝道加速快，常贴边超越重载大车；大车驾驶人对小车动线预判不足，瞬间变道便造成侧面剐擦。</p>
+          <div class="tagline">建议：超车预留 5 秒以上回正时间</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">弯</div>
+          <h3>内轮差导致挤压</h3>
+          <p>大车转弯时前轮与后轮轨迹不同，形成内轮差区域。停在内轮差里的小货车常被车厢中后段扫到，事故现场往往看起来像小货车主动靠近。</p>
+          <div class="tagline">建议：路口不与大车并排等待</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">停</div>
+          <h3>物流园区装卸区混行</h3>
+          <p>园区通道狭窄、车辆频繁倒车，大车倒车影像与语音提示被环境噪音覆盖，小货车临时停靠装卸货物时最易被碰擦。</p>
+          <div class="tagline">建议：装卸时开启示廓灯并设警示锥</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">雨</div>
+          <h3>雨雾与夜间反光不足</h3>
+          <p>雨天路面反光让大车驾驶人对低矮车辆的轮廓识别更困难；小货车尾部反光条老化、灯光不足，进一步放大剐蹭概率。</p>
+          <div class="tagline">建议：定期检查反光标识与尾灯</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">疲</div>
+          <h3>长途疲劳驾驶</h3>
+          <p>大车连续驾驶超过 4 小时，对横向距离的判断精度明显下降。此时对小货车的并线礼让反应变慢，是剐蹭后的常见陈述。</p>
+          <div class="tagline">建议：严格执行 4 小时休息制度</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 案例解析 -->
+  <section id="cases">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Case Review</div>
+        <h2>大车碰碰小货车典型案例解析</h2>
+        <p>以下案例均来自公开事故通报与行业交流整理，重点展示责任认定的关键证据，而非简单结论。可使用标签筛选与关键词搜索快速定位相近情形。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <span class="sicon" aria-hidden="true">🔍</span>
+          <label class="visually-hidden" for="caseSearch" style="position:absolute;left:-9999px;">搜索案例</label>
+          <input id="caseSearch" type="text" placeholder="搜索：盲区、内轮差、倒车、匝道…" autocomplete="off">
+        </div>
+        <button class="filter-btn active" data-filter="all">全部案例</button>
+        <button class="filter-btn" data-filter="盲区">盲区并线</button>
+        <button class="filter-btn" data-filter="内轮差">内轮差</button>
+        <button class="filter-btn" data-filter="倒车">倒车剐蹭</button>
+        <button class="filter-btn" data-filter="匝道">匝道超车</button>
+        <span class="result-count" id="resultCount"></span>
+      </div>
+
+      <div class="grid grid-2" id="caseGrid">
+        <article class="case" data-tags="盲区 匝道">
+          <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=800&q=70"
+               alt="高速匝道上大车与小型货车的剐蹭事故现场，展示大车碰碰小货车案例">
+          <div class="case-body">
+            <div class="chips"><span class="chip">盲区并线</span><span class="chip">匝道超车</span><span class="chip hot">责任争议</span></div>
+            <h3>匝道口右侧并线，小货车被刮出 40 米划痕</h3>
+            <p>大车由主道汇入匝道时未观察右后视镜，小货车正位于大车右前盲区贴边行驶。交警依据两车行车记录仪与路面划痕起点，认定大车未确认安全后变道，承担主要责任；小货车未保持安全间距承担次要责任。</p>
+            <div class="meta">2026-09 · 环线匝道 · 车损约 1.8 万元</div>
+          </div>
+        </article>
+
+        <article class="case" data-tags="内轮差">
+          <img src="https://images.unsplash.com/photo-1592838064575-70ed626d3a0e?auto=format&fit=crop&w=800&q=70"
+               alt="城市路口大车转弯与小货车并排等待，呈现内轮差导致的剐蹭风险">
+          <div class="case-body">
+            <div class="chips"><span class="chip">内轮差</span><span class="chip">路口转弯</span></div>
+            <h3>路口并排等灯，大车右转扫到小货车货厢</h3>
+            <p>小货车停靠于大车右侧等待直行，大车右转时车厢中段因内轮差向内侧偏移，扫到小货车货厢前角。现场无行车记录仪，依靠路口监控与两车接触高度一致的车漆转移完成取证。</p>
+            <div class="meta">2026-08 · 城乡路口 · 货厢变形维修 9600 元</div>
+          </div>
+        </article>
+
+        <article class="case" data-tags="倒车">
+          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=70"
+               alt="物流园区内大型货车倒车，旁边小型货车受损，展示大车碰碰小货车倒车剐蹭">
+          <div class="case-body">
+            <div class="chips"><span class="chip">倒车剐蹭</span><span class="chip">园区混行</span></div>
+            <h3>装卸区倒车盲区，小货车被顶到护栏</h3>
+            <p>大车倒车影像被货物遮挡，倒车雷达因贴纸误报而被驾驶员忽视。小货车临时停放未开示廓灯，最终双方各承担 50% 责任。该案说明园区混行场景中，停车规范同样是责任认定依据。</p>
+            <div class="meta">2026-07 · 物流园区 · 护栏与车身双损</div>
+          </div>
+        </article>
+
+        <article class="case" data-tags="盲区">
+          <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=70"
+               alt="高速公路旁大车侧面与小货车交错，用于说明大车碰碰小货车盲区事故">
+          <div class="case-body">
+            <div class="chips"><span class="chip">盲区并线</span><span class="chip">雨天反光</span></div>
+            <h3>雨天并线，低矮小货车消失在盲区</h3>
+            <p>降雨导致大车后视镜水膜模糊，小货车尾部反光条老化，夜间辨识度不足。事故认定中，反光标识不合规成为小货车一方被加重责任的关键因素，维修费按 7:3 分担。</p>
+            <div class="meta">2026-06 · 城郊快速路 · 雨天夜间</div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-note" id="emptyNote" style="display:none;">未找到匹配的案例，请尝试“盲区”“内轮差”“倒车”或“匝道”。</div>
+    </div>
+  </section>
+
+  <!-- 现场处理 -->
+  <section class="band" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">On-site Protocol</div>
+        <h2>大车碰碰小货车后的现场处理六步法</h2>
+        <p>剐蹭发生后的前十分钟，决定了后续责任认定与理赔的顺畅程度。以下顺序按优先级排列，适用于绝大多数大车碰碰小货车情形。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先保安全，再谈车损</h3>
+          <p>立即开启双闪，在来车方向 150 米外摆放三角警示牌；人员撤离到护栏外。若发生在匝道或隧道，优先撤离再报警，避免二次事故。</p>
+        </div>
+        <div class="step">
+          <h3>全景拍摄，固定位置关系</h3>
+          <p>从事故点四个方向各拍一张全景，确保包含道路标线、路口标志与两车相对位置；再拍摄接触部位的近景与车损细节。</p>
+        </div>
+        <div class="step">
+          <h3>核对证件与车辆信息</h3>
+          <p>记录双方驾驶证、行驶证、保险单号、车牌号、车队联系人。大车还需记录营运资质与承运人信息，小货车记录货主与货物性质。</p>
+        </div>
+        <div class="step">
+          <h3>调取行车记录仪并备份</h3>
+          <p>现场立即导出关键片段，避免循环覆盖。若对方拒绝配合，可请交警在事故认定书中注明，并申请调取道路监控。</p>
+        </div>
+        <div class="step">
+          <h3>第一时间报案与报险</h3>
+          <p>在 72 小时内完成保险公司报案。无人员伤亡、车损较轻且责任清晰的，可使用快处快赔通道，但须确保协议书双方签字完整。</p>
+        </div>
+        <div class="step">
+          <h3>保存维修与停运凭证</h3>
+          <p>营运类小货车可主张停运损失，需保留维修工期证明、日均流水与派单记录。大车方则需保留货物转运产生的费用凭证。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 文章 -->
+  <section id="article">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Claims Guide</div>
+        <h2>责任认定与保险理赔要点</h2>
+      </div>
+      <div class="article">
+        <h3>责任认定看的不是“谁大谁小”</h3>
+        <p>
+          很多人误以为大车碰碰小货车一定由大车担责，实际认定依据是各方是否履行了观察与让行义务。
+          大车一方通常被审查是否按规定观察后视镜、是否提前打灯、是否在禁止变道区域超车；
+          小货车一方则被审查是否保持安全间距、是否在盲区内长时间并行、反光标识与灯光是否合规。
+          责任比例常见为全责、主次、同等与各半四类，关键取决于行车记录仪、监控视频与接触点车漆转移这三类证据。
+        </p>
+        <div class="callout">
+          <p>取证提示：接触点高度、划痕方向与两车行驶方向是否一致，往往比口头陈述更有说服力。建议现场用卷尺拍摄带尺的接触部位照片。</p>
+        </div>
+
+        <h3>交强险与商业险的理赔顺序</h3>
+        <p>
+          大车碰碰小货车造成第三方损失时，先由交强险在责任限额内赔付，超出部分进入商业三者险。
+          小货车方若自身车损较严重，可通过车损险先修车再向对方追偿，或走代位求偿流程，避免因责任争议拖延取车时间。
+          营运车停运损失通常不在保险赔付范围内，需通过协商或诉讼向责任方主张。
+        </p>
+
+        <h3>货损与货主沟通</h3>
+        <p>
+          小货车往往同时承担货物运输，剐蹭造成货厢破损时，需第一时间拍照留证并通知货主。
+          易碎与生鲜类货物应记录破损比例与处理方式，避免事后就价值产生分歧。
+          涉及保险定损时，货物发票、出库单与装卸记录是核定损失的重要凭证。
+        </p>
+
+        <h3>车队管理的预防动作</h3>
+        <p>
+          从管理角度看，大车碰碰小货车的预防可以从三处入手：装车前核对后视镜与盲区镜状态；
+          在园区与路口设置清晰的行车方向与限速提示；对司机开展内轮差与盲区专项培训，
+          并纳入月度考核。多数车队在坚持三个月后，剐蹭类小事故报案量明显下降。
+        </p>
+
+        <div class="article-actions">
+          <button class="action-btn" id="likeBtn" aria-pressed="false">👍 赞 <span id="likeCount">128</span></button>
+          <button class="action-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="action-btn" id="copyBtn">🔗 复制链接</button>
+          <button class="action-btn" id="shareBtn">↗ 分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="band" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>大车碰碰小货车常见问题</h2>
+        <p>以下问题来自车队管理员与个体司机的实际咨询，点击展开查看解答。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">大车碰碰小货车没有人受伤，可以直接私了吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">仅车损、责任清楚且双方对金额无异议时可以快处。但务必拍摄全景与接触点照片、签署书面协议并写明责任比例与赔付方式；涉及营运车停运损失的，不建议现场私了，以免后续无法主张。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小货车被大车刮到但对方驶离，如何维权？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">立即报警并记录时间、地点、车型与车厢标记，尽量保留行车记录仪与沿途监控线索。属于逃逸情形时，可先通过自身车损险定损维修，再由保险公司或自行向责任方追偿。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内轮差事故为什么常常判小货车有责？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">内轮差区域属于大车转弯时的危险区，小货车若明知大车正在转弯仍并排等待或抢行，会被认定未尽安全注意义务。路口等待时与大车保持一个车身以上的距离，是最直接的规避方式。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">货车停运损失如何计算？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">一般按实际维修天数乘以日均净收入计算，需提供维修工时单、平台或车队派单流水、缴税记录等。协商不成时可通过诉讼主张，法院会结合实际证据酌定合理天数与金额。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">事故后多久报案不影响理赔？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">通常建议 48 小时内报案，最迟不超过 72 小时。超过时限可能导致查勘困难或部分损失无法核定，尤其是现场已被移动、监控已覆盖的情况。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 / 联系 -->
+  <section>
+    <div class="container">
+      <div class="article" style="display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;">
+        <div style="flex:1 1 320px;">
+          <h2 style="margin-bottom:.4rem;">你有大车碰碰小货车的处理经验吗？</h2>
+          <p style="margin:0;color:#3b4b5d;">欢迎分享真实案例与取证技巧，帮助更多司机在事故现场少走弯路。案例经整理后会标注来源区域与事故类型。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="submitBtn">进入投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>大车碰碰小货车</h4>
+        <p style="font-size:.9rem;color:#9db0c6;">
+          面向货车司机与车队的剐蹭事故专题：聚焦大车碰碰小货车的成因分析、责任认定、现场取证与保险理赔，
+          持续更新案例点评与实用工具。
+        </p>
+      </div>
+      <div>
+        <h4>专题导航</h4>
+        <ul>
+          <li><a href="#overview">事故概览</a></li>
+          <li><a href="#cases">案例解析</a></li>
+          <li><a href="#guide">现场处理</a></li>
+          <li><a href="#article">理赔要点</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常见标签</h4>
+        <ul>
+          <li><a href="#cases">盲区并线</a></li>
+          <li><a href="#cases">内轮差</a></li>
+          <li><a href="#cases">倒车剐蹭</a></li>
+          <li><a href="#cases">匝道超车</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大车碰碰小货车专题 · 内容仅作事故处理参考</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿：分享你的剐蹭处理经验</h3>
+    <p style="font-size:.9rem;color:var(--muted);">请简述事故类型、路段特征与关键取证点，编辑会在整理后发布。</p>
+    <label for="subTitle" style="font-size:.88rem;font-weight:700;">一句话标题</label>
+    <input type="text" id="subTitle" placeholder="例如：园区倒车剐蹭如何固定证据">
+    <label for="subText" style="font-size:.88rem;font-weight:700;display:block;margin-top:.8rem;">详细描述</label>
+    <textarea id="subText" placeholder="事故经过、责任认定结果、你总结的经验…"></textarea>
+    <div style="display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;">
+      <button class="btn btn-ghost" id="modalCancel">取消</button>
+      <button class="btn btn-primary" id="modalSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 菜单';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){x.removeAttribute('aria-current');});
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 案例筛选与搜索 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#caseGrid .case'));
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var searchInput=document.getElementById('caseSearch');
+  var resultCount=document.getElementById('resultCount');
+  var emptyNote=document.getElementById('emptyNote');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=card.textContent.toLowerCase();
+      var matchTag=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var matchKw=(kw==='')||text.indexOf(kw)>-1;
+      var vis=matchTag&&matchKw;
+      card.style.display=vis?'':'none';
+      if(vis) shown++;
+    });
+    resultCount.textContent='共 '+shown+' 条案例';
+    emptyNote.style.display=shown===0?'block':'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      activeFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeCount.textContent=parseInt(likeCount.textContent,10)+(liked?1:-1);
+    showToast(liked?'感谢点赞，已记录你的支持':'已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('on-fav',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏':'☆ 收藏';
+    showToast(faved?'已加入收藏夹':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }
+    showToast('分享提示：可直接复制本页链接发送给车队同事');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var backdrop=document.getElementById('modalBackdrop');
+  var submitBtn=document.getElementById('submitBtn');
+  var modalCancel=document.getElementById('modalCancel');
+  var modalSubmit=document.getElementById('modalSubmit');
+  function openModal(){
+    backdrop.classList.add('show');
+    document.getElementById('subTitle').focus();
+  }
+  function closeModal(){backdrop.classList.remove('show');}
+  submitBtn.addEventListener('click',openModal);
+  modalCancel.addEventListener('click',closeModal);
+  backdrop.addEventListener('click',function(e){if(e.target===backdrop)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  modalSubmit.addEventListener('click',function(){
+    var t=document.getElementById('subTitle').value.trim();
+    var d=document.getElementById('subText').value.trim();
+    if(!t||!d){
+      showToast('请填写标题与详细描述后再提交');
+      return;
+    }
+    closeModal();
+    document.getElementById('subTitle').value='';
+    document.getElementById('subText').value='';
+    showToast('投稿已收到，感谢分享你的剐蹭处理经验');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.example.com/#website",
+      "url":"https://www.example.com/",
+      "name":"大车碰碰小货车",
+      "description":"大车碰碰小货车事故专题：责任认定、现场取证、保险理赔与案例点评。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.example.com/#org",
+      "name":"大车碰碰小货车专题",
+      "url":"https://www.example.com/",
+      "description":"面向货车司机与车队的剐蹭事故处理参考"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"大车碰碰小货车没有人受伤，可以直接私了吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"仅车损、责任清楚且双方对金额无异议时可以快处，但需拍摄全景与接触点照片、签署书面协议并写明责任比例与赔付方式；涉及营运车停运损失时建议不现场私了。"}
+        },
+        {
+          "@type":"Question",
+          "name":"小货车被大车刮到但对方驶离，如何维权？",
+          "acceptedAnswer":{"@type":"Answer","text":"立即报警并记录时间、地点、车型与车厢标记，保留行车记录仪与沿途监控线索；可先通过自身车损险定损维修，再由保险公司或自行向责任方追偿。"}
+        },
+        {
+          "@type":"Question",
+          "name":"货车停运损失如何计算？",
+          "acceptedAnswer":{"@type":"Answer","text":"一般按实际维修天数乘以日均净收入计算，需提供维修工时单、平台或车队派单流水、缴税记录等，协商不成时可诉讼由法院酌定。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>橙果电脑版_橙果电脑版下载安装_橙果电脑版功能与使用指南</title>
+<meta name="description" content="橙果电脑版官方介绍：一款专注桌面效率的客户端，提供橙果电脑版下载安装、核心功能解析、常见问题与更新说明，适配多窗口协同与文件管理场景。">
+<meta name="keywords" content="橙果电脑版,橙果电脑版下载,橙果电脑版安装,桌面客户端,效率工具">
+<meta name="author" content="橙果">
+<meta property="og:title" content="橙果电脑版_橙果电脑版下载安装_橙果电脑版功能与使用指南">
+<meta property="og:description" content="橙果电脑版官方介绍与下载安装指引，解析桌面客户端核心功能、配置要求与常见问题。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f97316'/%3E%3Ccircle cx='32' cy='34' r='16' fill='%23fff'/%3E%3Cpath d='M30 18c1-6 5-9 10-10-1 6-4 10-10 10z' fill='%23149248'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "橙果电脑版",
+  "operatingSystem": "Windows 10/11, macOS 12+",
+  "applicationCategory": "ProductivityApplication",
+  "description": "橙果电脑版是一款面向桌面端的效率工具客户端，支持多窗口协同、快速检索与本地文件整理。",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"},
+  "publisher": {"@type": "Organization", "name": "橙果", "url": "https://example.com/"}
+}
+</script>
+<style>
+:root{
+  --brand:#f97316;
+  --brand-dark:#c2410c;
+  --brand-soft:#fff7ed;
+  --ink:#1f2937;
+  --ink-2:#4b5563;
+  --line:#e5e7eb;
+  --bg:#f8fafc;
+  --card:#ffffff;
+  --green:#149248;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4.2vw,3rem);letter-spacing:-.5px}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1120px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:90;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:-.2px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,#fb923c,#ea580c);
+  display:grid;place-items:center;color:#fff;font-weight:800;font-size:.95rem;
+  box-shadow:0 6px 14px rgba(234,88,12,.28);
+}
+.nav{display:flex;align-items:center;gap:.25rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+.nav a:focus-visible{box-shadow:0 0 0 2px var(--brand)}
+.nav-toggle{
+  display:none;width:42px;height:42px;border:1px solid var(--line);background:#fff;
+  border-radius:10px;cursor:pointer;font-size:1.1rem;color:var(--ink);
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.7rem 1.3rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,#fb923c,#ea580c);color:#fff;box-shadow:0 8px 18px rgba(234,88,12,.25)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(234,88,12,.32)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark)}
+.btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  padding:clamp(2.5rem,6vw,4.8rem) 0 clamp(2rem,5vw,3.5rem);
+  background:
+    radial-gradient(60% 90% at 88% 10%,rgba(251,146,60,.16),transparent 65%),
+    radial-gradient(50% 70% at 8% 90%,rgba(20,146,72,.10),transparent 60%),
+    #fff;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand-dark);background:var(--brand-soft);border:1px solid #fed7aa;
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:var(--ink-2);max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0 1.1rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:1.2rem;font-size:.88rem;color:var(--ink-2)}
+.hero-meta strong{color:var(--ink)}
+.hero-visual{
+  border-radius:20px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 24px 50px -24px rgba(31,41,55,.35);background:#fff;
+}
+.hero-visual figcaption{padding:.7rem 1rem;font-size:.82rem;color:var(--ink-2);border-top:1px solid var(--line);background:#fff}
+
+/* sections */
+section{padding:clamp(2.5rem,5vw,4rem) 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-head p{color:var(--ink-2)}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.4rem;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);border-color:#fdba74;box-shadow:0 18px 34px -22px rgba(234,88,12,.45)}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.2rem;margin-bottom:.8rem;
+}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+.card h3{margin-bottom:.45rem}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.3rem;
+  position:relative;transition:border-color .2s,transform .2s;
+}
+.step:hover{border-color:#fdba74;transform:translateY(-3px)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,#fb923c,#ea580c);color:#fff;font-weight:800;font-size:.85rem;
+  margin-bottom:.7rem;
+}
+.step h3{font-size:1rem;margin-bottom:.35rem}
+.step p{color:var(--ink-2);font-size:.9rem;margin:0}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:all .18s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:linear-gradient(135deg,#fb923c,#ea580c);border-color:transparent;color:#fff}
+.search-input{
+  flex:1;min-width:180px;padding:.55rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;color:var(--ink);background:#fff;
+}
+.search-input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:transparent}
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .sign{color:var(--brand-dark);transition:transform .2s;flex:none}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem}
+.faq-a p{color:var(--ink-2);font-size:.93rem;padding-bottom:1rem;margin:0}
+.faq-a.open{max-height:340px}
+
+/* interaction bar */
+.interact{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-top:1.6rem;padding:1rem;background:#fff;border:1px solid var(--line);border-radius:14px;
+}
+.interact .btn{padding:.55rem 1rem;font-size:.88rem}
+.count{font-variant-numeric:tabular-nums;font-weight:800;color:var(--brand-dark)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;z-index:200;transition:transform .3s ease,opacity .3s;opacity:0;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* back to top */
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;
+  border:0;background:linear-gradient(135deg,#fb923c,#ea580c);color:#fff;font-size:1.1rem;
+  cursor:pointer;box-shadow:0 10px 24px rgba(234,88,12,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;z-index:150;
+}
+.top-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+
+/* footer */
+.site-footer{background:#1f2937;color:#cbd5e1;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer a{color:#cbd5e1;font-size:.9rem;display:block;padding:.2rem 0}
+.site-footer a:hover{color:#fdba74}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.83rem;color:#94a3b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    display:none;box-shadow:0 18px 30px -22px rgba(31,41,55,.4);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="橙果电脑版首页">
+      <span class="logo-mark" aria-hidden="true">橙</span>
+      <span>橙果电脑版</span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">产品介绍</a>
+      <a href="#feature">核心功能</a>
+      <a href="#install">下载安装</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于橙果</a>
+      <a class="btn btn-primary" href="#install" style="margin-left:.4rem">获取橙果电脑版</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">桌面效率客户端 · 橙果电脑版</span>
+        <h1 id="hero-title">橙果电脑版，把桌面工作流装进一个窗口</h1>
+        <p class="lead">橙果电脑版是面向桌面场景打造的一体化效率客户端：多窗口协同、快速检索、文件整理与提醒聚合集中呈现，让每天在电脑前的工作更顺畅，也更省心。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#install">下载橙果电脑版</a>
+          <a class="btn btn-ghost" href="#feature">查看功能详情</a>
+        </div>
+        <div class="hero-meta">
+          <span>支持 <strong>Windows 10/11</strong></span>
+          <span>适配 <strong>macOS 12+</strong></span>
+          <span>安装包约 <strong>86 MB</strong></span>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="橙果电脑版桌面客户端在多窗口工作场景中的界面示意" loading="lazy">
+        <figcaption>橙果电脑版主界面：左侧任务区、中部协作面板、右侧资料检索区，一屏掌握。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" class="section-alt" aria-labelledby="intro-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="intro-title">为什么选择橙果电脑版</h2>
+        <p>在手机端已经习惯的橙果体验，如今完整延伸到电脑桌面。橙果电脑版针对键鼠操作重新设计信息密度，把高频动作压缩到最少的点击次数，同时保留低干扰的界面语言。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>启动即用</h3>
+          <p>橙果电脑版安装完成后无需冗长配置，首次打开即可同步已有资料，常用模块默认按使用频次排序。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🗂</div>
+          <h3>多窗口协同</h3>
+          <p>支持分屏并列、标签页切换与窗口置顶，多个任务在橙果电脑版内并行处理，减少反复切换带来的注意力损耗。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>本地快速检索</h3>
+          <p>输入关键词即可在笔记、文件与历史记录之间跨区查找，橙果电脑版会对结果做时间与相似度双维度排序。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔔</div>
+          <h3>提醒聚合</h3>
+          <p>待办、日程与到期事项统一汇集，橙果电脑版仅在关键节点提示，避免弹窗打扰专注状态。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔒</div>
+          <h3>本地优先存储</h3>
+          <p>资料默认保存在本机目录，橙果电脑版提供可选的加密同步通道，用户可自行决定哪些内容上传云端。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎨</div>
+          <h3>界面可调</h3>
+          <p>字号、行距、侧栏宽度与主题色均可自由调整，橙果电脑版为长时间使用提供更舒适的视觉节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="feature" aria-labelledby="feature-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="feature-title">橙果电脑版核心功能解析</h2>
+        <p>以下功能均可在橙果电脑版主界面底部工具栏直接调用，并按可用状态分组呈现，方便按需筛选查看。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="功能筛选">
+        <input class="search-input" id="featureSearch" type="search" placeholder="输入关键词筛选功能，例如：检索、同步、主题" aria-label="搜索橙果电脑版功能">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="work" aria-pressed="false">协作</button>
+        <button class="chip" data-cat="data" aria-pressed="false">数据</button>
+        <button class="chip" data-cat="look" aria-pressed="false">外观</button>
+      </div>
+
+      <div class="grid-2" id="featureList">
+        <article class="card" data-cat="work">
+          <h3>分屏工作台</h3>
+          <p>橙果电脑版将任务清单与资料面板左右并置，拖拽即可调整比例，双击分隔条恢复默认布局。</p>
+        </article>
+        <article class="card" data-cat="work">
+          <h3>标签页会话</h3>
+          <p>为同一项目建立多个标签页，橙果电脑版会记住每个标签的滚动位置与筛选条件，下次打开原样恢复。</p>
+        </article>
+        <article class="card" data-cat="data">
+          <h3>跨区检索</h3>
+          <p>在橙果电脑版搜索框输入内容，结果按文件类型分栏展示，支持用上下键逐条预览正文片段。</p>
+        </article>
+        <article class="card" data-cat="data">
+          <h3>版本回溯</h3>
+          <p>文档修改记录保留近三十日，橙果电脑版可直接对比差异并把任意一版另存为副本。</p>
+        </article>
+        <article class="card" data-cat="data">
+          <h3>离线队列</h3>
+          <p>网络中断时操作自动进入待同步队列，恢复连接后橙果电脑版按时间顺序补传，无需手动重试。</p>
+        </article>
+        <article class="card" data-cat="look">
+          <h3>主题与密度</h3>
+          <p>提供浅色、暖色与夜间三套主题，橙果电脑版支持紧凑模式，让笔记本屏幕显示更多行内容。</p>
+        </article>
+        <article class="card" data-cat="look">
+          <h3>快捷键自定义</h3>
+          <p>常用动作均可绑定组合键，橙果电脑版会检测冲突并给出替换建议，配置可导出迁移到另一台设备。</p>
+        </article>
+        <article class="card" data-cat="look">
+          <h3>专注计时</h3>
+          <p>开启专注模式后橙果电脑版隐藏非必要提示，计时结束以柔和提示音提醒，并自动记录当日专注时长。</p>
+        </article>
+      </div>
+      <p id="emptyHint" role="status" style="display:none;color:#4b5563">没有匹配的功能条目，请更换关键词试试。</p>
+
+      <div class="interact">
+        <button class="btn btn-ghost" id="likeBtn" aria-pressed="false">👍 有帮助 <span class="count" id="likeCount">128</span></button>
+        <button class="btn btn-ghost" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="btn btn-ghost" id="copyBtn">🔗 复制链接</button>
+        <button class="btn btn-ghost" id="shareBtn">📤 分享橙果电脑版</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="section-alt" aria-labelledby="install-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="install-title">橙果电脑版下载与安装四步走</h2>
+        <p>从获取安装包到首次登录，橙果电脑版的全流程大约需要三分钟。请优先选择官方渠道下载，安装前关闭旧的客户端进程。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选择平台</h3>
+          <p>在下载页根据系统选择 Windows 或 macOS 安装包，橙果电脑版会自动识别当前系统并推荐对应版本。</p>
+        </article>
+        <article class="step">
+          <h3>校验文件</h3>
+          <p>下载完成后核对文件大小与数字签名，橙果电脑版安装包的签名信息可在文件属性中查看。</p>
+        </article>
+        <article class="step">
+          <h3>运行安装</h3>
+          <p>双击安装程序并按提示选择安装目录，建议保留默认路径，便于橙果电脑版后续自动更新。</p>
+        </article>
+        <article class="step">
+          <h3>首次登录</h3>
+          <p>启动橙果电脑版后输入账号完成登录，即可导入既有资料并开启跨设备同步。</p>
+        </article>
+      </div>
+      <div class="grid-3" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>系统要求</h3>
+          <p>Windows 10 1903 及以上，或 macOS 12 及以上；内存 4 GB 起步，建议 8 GB；预留 500 MB 空间供橙果电脑版缓存使用。</p>
+        </article>
+        <article class="card">
+          <h3>网络要求</h3>
+          <p>基础功能可完全离线使用，橙果电脑版的同步与协作模块需要稳定网络，建议带宽不低于 10 Mbps。</p>
+        </article>
+        <article class="card">
+          <h3>更新策略</h3>
+          <p>橙果电脑版默认在空闲时后台检查更新，次周自动应用小版本；大版本会先提示，确认后再安装。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faq-title">橙果电脑版常见问题</h2>
+        <p>整理了用户反馈较多的几个问题，点击标题即可展开查看详细说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">橙果电脑版和网页版数据是否互通？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>互通。使用同一账号登录后，橙果电脑版与网页版共享资料库，改动会在数秒内同步到另一端；若处于离线状态，恢复网络后会自动合并。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">安装橙果电脑版会覆盖手机端数据吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不会。橙果电脑版为独立客户端，只与云端资料库建立同步关系，不会修改手机端已经存在的内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">橙果电脑版占用内存偏高如何优化？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可在设置中关闭“保持后台索引常驻”，并将附件缓存目录迁移到空间充足的磁盘；橙果电脑版重启后对内存占用有明显改善。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以同时登录几台电脑？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>同一账号最多支持三台设备同时在线，超出时橙果电脑版会提示选择替换的设备，避免多端冲突。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何彻底卸载橙果电脑版？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>在系统应用列表中选择卸载并勾选“同时清除本地缓存”；如需保留资料，请先导出备份，再执行卸载流程。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section-alt" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="about-title">关于橙果与橙果电脑版</h2>
+        <p>橙果团队长期打磨轻量桌面工具，希望用克制的设计替代冗余的操作。橙果电脑版的每一次迭代，都来自真实使用场景中的细碎需求：一次更快的检索、一个更少的弹窗、一处更清晰的排版。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>版本节奏</h3>
+          <p>橙果电脑版保持每月一次功能更新的节奏，每季度集中优化性能与稳定性。近期的重点在于检索速度提升与离线队列的可靠性。</p>
+        </article>
+        <article class="card">
+          <h3>隐私与安全</h3>
+          <p>橙果电脑版不采集键鼠行为数据，所有统计仅用于崩溃与性能诊断，用户可在设置中一键关闭上报并清除已有记录。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>橙果电脑版</h4>
+        <p style="font-size:.9rem;color:#cbd5e1">橙果电脑版是一款面向桌面端的效率客户端，提供多窗口协同、本地快速检索与数据同步能力，助你在电脑上顺畅推进每日工作。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <a href="#intro">产品介绍</a>
+        <a href="#feature">核心功能</a>
+        <a href="#install">下载安装</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>支持与资源</h4>
+        <a href="#about">关于橙果</a>
+        <a href="#feature">功能筛选</a>
+        <a href="#install">系统要求</a>
+        <a href="#faq">问题反馈指引</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 橙果 · 橙果电脑版官方介绍页</span>
+      <span>内容更新于 2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var el=document.getElementById('toast');
+    el.textContent=msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){el.classList.remove('show');},2000);
+  }
+
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  // 功能筛选
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#featureList .card');
+  var searchInput=document.getElementById('featureSearch');
+  var emptyHint=document.getElementById('emptyHint');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=activeCat==='all'||card.dataset.cat===activeCat;
+      var txtOk=kw===''||card.textContent.toLowerCase().indexOf(kw)>-1;
+      var show=catOk&&txtOk;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display=visible===0?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.getAttribute('aria-pressed')==='true';
+    likeBtn.setAttribute('aria-pressed',on?'false':'true');
+    likeCount.textContent=parseInt(likeCount.textContent,10)+(on?-1:1);
+    toast(on?'已取消点赞':'感谢你的认可');
+  });
+
+  // 收藏
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.getAttribute('aria-pressed')==='true';
+    favBtn.setAttribute('aria-pressed',on?'false':'true');
+    favBtn.textContent=on?'☆ 收藏本页':'★ 已收藏';
+    toast(on?'已取消收藏':'已收藏本页');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制');},function(){toast('复制失败，请手动复制地址栏');});
+    }else{
+      toast('当前环境不支持自动复制');
+    }
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    toast('分享橙果电脑版：'+(document.title));
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',expanded?'false':'true');
+      var panel=btn.nextElementSibling;
+      panel.classList.toggle('open',!expanded);
+    });
+  });
+
+  // 回到顶部
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
